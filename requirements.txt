@@ -1,0 +1,9 @@
+pandas==3.1.0
+torch==2.15.0+cu134
+numpy==2.5.4
+Jupyter
+matplotlib==3.11.2
+seaborn==0.13.2
+streamlit==1.67.0
+scikit-learn==1.9.1
+notebook==7.6.6
