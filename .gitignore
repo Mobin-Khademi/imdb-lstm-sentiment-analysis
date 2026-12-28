@@ -1,0 +1,38 @@
+```gitignore
+# Dataset
+aclImdb/
+aclImdb_v1.tar.gz
+4.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary model checkpoints
+best_lstm_model.pt
+best_bilstm_model.pt
+best_improved_lstm_model.pt
+*.pth
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+```
